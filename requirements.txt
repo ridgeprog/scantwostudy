@@ -1,6 +1,5 @@
 streamlit
 firebase-admin
-pandas
-numpy 
+PIL
 matplotlib
 streamlit-calendar
